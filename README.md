@@ -1,7 +1,8 @@
-# GanbibiShop web demo
+# GanbibiShop — Web Playtest
+Public WebGL playtest prototype (portrait 9:16). This repository contains the compiled browser build only. The Unity source project, original artwork, player save data and local development documents are not published here.
 
-Dedicated public GitHub Pages deployment repository for GanbibiShop browser playtests.
-
-This repository contains only web-ready deployable test builds and the initial landing page, not the Unity source, editor project, credentials, or development documents. The landing page is not a playable game build.
-
-Publish by replacing the site files in the root of the main branch with the contents of an approved WebGL build. Keep .nojekyll so GitHub Pages serves build files directly. The public entry point is https://christophehuang.github.io/ganbibishop-web-demo/.
+- Launch: https://christophehuang.github.io/ganbibishop-web-demo/
+- Version: 0.1.0-test
+- Core test loop: buy ingredients, open shop, make and collect desserts, deliver orders, rest at the end of the day, research new tools and recipes.
+- Prototype art and balance are subject to review. No real-money transactions, ads or online account features.
+- Font software: see LICENSE-FONT.txt.

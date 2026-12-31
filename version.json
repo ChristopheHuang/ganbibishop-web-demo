@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "sha256": "9B61E81D9650FCA4B58C1EF93B954A48243C665C8512BE176ABA83C8693291AF",
+      "bytes": 19383865,
+      "name": "20261231_031327_WebGL_Phase1_Validated.data.unityweb"
+    },
+    {
+      "sha256": "52D909C13057442C5166D640AF3AB433A76E432297CF6399D1F6134115FE0925",
+      "bytes": 78008,
+      "name": "20261231_031327_WebGL_Phase1_Validated.framework.js.unityweb"
+    },
+    {
+      "sha256": "5374065DF5C9782D5BC1FB0C9DC3661497BD29E33D97CC15852C4781A7B88221",
+      "bytes": 48818,
+      "name": "20261231_031327_WebGL_Phase1_Validated.loader.js"
+    },
+    {
+      "sha256": "25CED9A9724931B9F4DA22179112EFFE6C3184D6E6471860AE0E61E5362B2E29",
+      "bytes": 10842238,
+      "name": "20261231_031327_WebGL_Phase1_Validated.wasm.unityweb"
+    }
+  ],
+  "version": "0.1.0-test",
+  "build": "20261231_031327_WebGL_Phase1_Validated",
+  "format": "Unity WebGL portrait prototype"
+}

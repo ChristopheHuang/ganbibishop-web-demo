@@ -1,27 +1,30 @@
 {
+  "version": "0.2.0-test",
+  "build": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety",
+  "format": "Unity WebGL 4:3 / 3:4 development playtest",
+  "sourceCommit": "3d4472eb2635fa02c71c01b63ec99674f1236be7",
+  "publishedAt": "2026-12-31T15:52:58.5776533+01:00",
+  "totalBytes": null,
   "files": [
     {
-      "sha256": "9B61E81D9650FCA4B58C1EF93B954A48243C665C8512BE176ABA83C8693291AF",
-      "bytes": 19383865,
-      "name": "20261231_031327_WebGL_Phase1_Validated.data.unityweb"
+      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.data.unityweb",
+      "bytes": 59919028,
+      "sha256": "F9ABA35D5A147D5AB246B9878AFB279A56A53B88ADA56017A8BC16ABF0239673"
     },
     {
-      "sha256": "52D909C13057442C5166D640AF3AB433A76E432297CF6399D1F6134115FE0925",
-      "bytes": 78008,
-      "name": "20261231_031327_WebGL_Phase1_Validated.framework.js.unityweb"
+      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.framework.js.unityweb",
+      "bytes": 85053,
+      "sha256": "1E65A746EB99998B351878DD33A69257FF21FEE7D2799F70175F727DC57D4CDC"
     },
     {
-      "sha256": "5374065DF5C9782D5BC1FB0C9DC3661497BD29E33D97CC15852C4781A7B88221",
+      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.loader.js",
       "bytes": 48818,
-      "name": "20261231_031327_WebGL_Phase1_Validated.loader.js"
+      "sha256": "EF935799EC8AF20148CAC25BBEF3EAB295AFC353E680D30FFA9F5788755CF8A7"
     },
     {
-      "sha256": "25CED9A9724931B9F4DA22179112EFFE6C3184D6E6471860AE0E61E5362B2E29",
-      "bytes": 10842238,
-      "name": "20261231_031327_WebGL_Phase1_Validated.wasm.unityweb"
+      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.wasm.unityweb",
+      "bytes": 11501457,
+      "sha256": "31F1FBB56C99A6F575D91F774C4C8FD9A975743245D42BC6ED0C36A3305F76DC"
     }
-  ],
-  "version": "0.1.0-test",
-  "build": "20261231_031327_WebGL_Phase1_Validated",
-  "format": "Unity WebGL portrait prototype"
+  ]
 }

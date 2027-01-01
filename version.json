@@ -1,30 +1,30 @@
 {
-  "version": "0.5.0-test",
-  "build": "20270101_134804_WebGL_0.5.0-test_M12Mobile",
+  "version": "0.5.1-test",
+  "build": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "6be2e0e01e089e5174ded5239cd981117193f02c",
-  "publishedAt": "2027-01-01T13:56:02.2919804+01:00",
-  "totalBytes": 42012263,
+  "sourceCommit": "09452d2f6a12c8001cb608fac39a403113783acc",
+  "publishedAt": "2027-01-01T14:09:17.0609537+01:00",
+  "totalBytes": 42029134,
   "files": [
     {
-      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.data.unityweb",
-      "bytes": 31661564,
-      "sha256": "FB7FF36746F1926155F34057C77205B722DE9A754FD43ED35ED5C480E3C489D0"
+      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.data.unityweb",
+      "bytes": 31668059,
+      "sha256": "E86037DFD1DD99B9F2E194AFA7381F91F373DF8E83C07B1979ECBA7770E835B4"
     },
     {
-      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.framework.js.unityweb",
-      "bytes": 84673,
-      "sha256": "2ED4846765BF7DC8E0F6F245DE868CDCCA8591E6EA93D42771E5685F71ECCB3A"
+      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.framework.js.unityweb",
+      "bytes": 84677,
+      "sha256": "C4E365D6BA5ED83E9359084CBB35311BEF08C99A70106E033B27D7A26E1681EF"
     },
     {
-      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.loader.js",
+      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.loader.js",
       "bytes": 48818,
-      "sha256": "5E5BEE4AF443178DF32D7ABB96048A8046BD739E89053E85399D4AE00EEB3347"
+      "sha256": "935D8D2AB11AEA27FD5EA939EBBB764AD3BB0EA4939544099E9560681EE75A36"
     },
     {
-      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.wasm.unityweb",
-      "bytes": 10217208,
-      "sha256": "BA668C597808729E946AFE721BDBF4A5524ADFF460E64AE99670C7BF59186E05"
+      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.wasm.unityweb",
+      "bytes": 10227580,
+      "sha256": "89055D9F8ADBACA62FB07482655A561B7774D55FC91BD5D9B110D4C22A9EB471"
     }
   ]
 }

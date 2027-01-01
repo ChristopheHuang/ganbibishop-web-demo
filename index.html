@@ -23,10 +23,14 @@ body{display:block;min-height:100vh;min-height:100dvh}
 const canvas=document.querySelector("#unity-canvas");
 const loading=document.querySelector("#loading");
 const touchCoarse=matchMedia("(pointer:coarse)").matches && navigator.maxTouchPoints>0;
-const renderDpr=touchCoarse?Math.min(window.devicePixelRatio||1,2):(window.devicePixelRatio||1);
-const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270101_134804_WebGL_0.5.0-test_M12Mobile.data.unityweb",frameworkUrl:"Build/20270101_134804_WebGL_0.5.0-test_M12Mobile.framework.js.unityweb",codeUrl:"Build/20270101_134804_WebGL_0.5.0-test_M12Mobile.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.5.0-test",matchWebGLToCanvasSize:true};
+const qualityMode=new URLSearchParams(location.search).get("quality");
+const nativeDpr=window.devicePixelRatio||1;
+const largeIPhone=/iPhone|iPod/i.test(navigator.userAgent)&&Math.min(screen.width,screen.height)>=428&&Math.max(screen.width,screen.height)>=926&&nativeDpr>=3;
+const mobileDprCap=qualityMode==="balanced"?2:(qualityMode==="hd"||largeIPhone?3:2);
+const renderDpr=touchCoarse?Math.min(nativeDpr,mobileDprCap):nativeDpr;
+const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.data.unityweb",frameworkUrl:"Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.framework.js.unityweb",codeUrl:"Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.5.1-test",matchWebGLToCanvasSize:true};
 window.ganbibiReady=false;window.ganbibiError=null;
-const script=document.createElement("script");script.src="Build/20270101_134804_WebGL_0.5.0-test_M12Mobile.loader.js";
+const script=document.createElement("script");script.src="Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.loader.js";
 script.onload=()=>createUnityInstance(canvas,config,p=>{
  document.querySelector("#bar").style.width=Math.round(p*100)+"%";document.querySelector("#percent").textContent=Math.round(p*100)+"%";
 }).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent="载入失败："+err;});

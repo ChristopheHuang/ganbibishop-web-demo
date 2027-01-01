@@ -1,30 +1,30 @@
 {
-  "version": "0.6.2-test",
-  "build": "20270101_195450_WebGL_0.6.2-test_M15SquarePads",
+  "version": "0.6.3-test",
+  "build": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "f7234cda22f3d58193222fa6e28e435e1ba83789",
-  "publishedAt": "2027-01-01T19:59:49.8585118+01:00",
-  "totalBytes": 43680877,
+  "sourceCommit": "3d34567923c640e9d5e443f883b3cff78bb95de7",
+  "publishedAt": "2027-01-01T20:25:05.0040161+01:00",
+  "totalBytes": 43680690,
   "files": [
     {
-      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.data.unityweb",
-      "bytes": 33288071,
-      "sha256": "0E1DE468AC5E392E49E0B2AC938ECF2527712C8BFDF8AB46E73041C6F37F3D88"
+      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.data.unityweb",
+      "bytes": 33288097,
+      "sha256": "442FF50D52953E3C5B1BDEC3845127D47B2CBC3EE8B5B56D7495EDA1EBE09CBD"
     },
     {
-      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.framework.js.unityweb",
+      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.framework.js.unityweb",
       "bytes": 84847,
-      "sha256": "0A5F172364051458D07743BE2E5B8E88B3A86DB028A12BB8EBA1B7C9E1F3B92E"
+      "sha256": "567110AAE6D3D077607AABD2F501626606D3536BA0FBE1F3AC6C7383AC354E6C"
     },
     {
-      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.loader.js",
+      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.loader.js",
       "bytes": 48818,
-      "sha256": "C20928B2B25DF8FE70DB234A30237F2C9F093E0693CB854404B19368E01D1CC3"
+      "sha256": "CF4F602AF3811ACE3980EA39233664F4F55481D39089F65A6152E4E7972B9363"
     },
     {
-      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.wasm.unityweb",
-      "bytes": 10259141,
-      "sha256": "6736BDCC00B0EB6E6A579F1408E9B8E07BF3261C6064AE7A0288408126B367BC"
+      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.wasm.unityweb",
+      "bytes": 10258928,
+      "sha256": "2BE5BEBDB03A83A5079F301EF275E833BF6062D05B3FC1C9821C51DA00C513B5"
     }
   ]
 }

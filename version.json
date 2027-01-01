@@ -1,30 +1,30 @@
 {
-  "version": "0.2.0-test",
-  "build": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety",
+  "version": "0.3.0-test",
+  "build": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining",
   "format": "Unity WebGL 4:3 / 3:4 development playtest",
-  "sourceCommit": "3d4472eb2635fa02c71c01b63ec99674f1236be7",
-  "publishedAt": "2026-12-31T15:52:58.5776533+01:00",
-  "totalBytes": null,
+  "sourceCommit": "6103ac5173e150fb6d89d0957062832636c4c010",
+  "publishedAt": "2027-01-01T02:16:27.5016861+01:00",
+  "totalBytes": 85512942,
   "files": [
     {
-      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.data.unityweb",
-      "bytes": 59919028,
-      "sha256": "F9ABA35D5A147D5AB246B9878AFB279A56A53B88ADA56017A8BC16ABF0239673"
+      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.data.unityweb",
+      "bytes": 73866114,
+      "sha256": "37679C4ABE0E6ED2A64A58F81563E8EBE0B756A0BB7766A35036B3D00C2F0B75"
     },
     {
-      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.framework.js.unityweb",
-      "bytes": 85053,
-      "sha256": "1E65A746EB99998B351878DD33A69257FF21FEE7D2799F70175F727DC57D4CDC"
+      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.framework.js.unityweb",
+      "bytes": 85060,
+      "sha256": "8685EF40AE65A8A9CEFC5C3154A219FA4FB9054AF89122EA8512A17EA2BBA9BB"
     },
     {
-      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.loader.js",
+      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.loader.js",
       "bytes": 48818,
-      "sha256": "EF935799EC8AF20148CAC25BBEF3EAB295AFC353E680D30FFA9F5788755CF8A7"
+      "sha256": "53330F538D8ECF2731594CA7B98E0D95A48522FA5D53F86D18235981BFC932C6"
     },
     {
-      "name": "20261231_154600_WebGL_0.2.0-test_M3_GuestVariety.wasm.unityweb",
-      "bytes": 11501457,
-      "sha256": "31F1FBB56C99A6F575D91F774C4C8FD9A975743245D42BC6ED0C36A3305F76DC"
+      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.wasm.unityweb",
+      "bytes": 11512950,
+      "sha256": "6030AE6282B1F6AB0C034568316E01FD1B7A9A9E5F5D58A56C2DD8CA6AE84038"
     }
   ]
 }

@@ -1,30 +1,30 @@
 {
-  "version": "0.4.0-test",
-  "build": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights",
-  "format": "Unity WebGL 4:3 / 3:4 development playtest",
-  "sourceCommit": "a9886c5b0842782a6d1fbc3abbc7d254a4026799",
-  "publishedAt": "2027-01-01T03:10:24.7002967+01:00",
-  "totalBytes": 93205322,
+  "version": "0.5.0-test",
+  "build": "20270101_134804_WebGL_0.5.0-test_M12Mobile",
+  "format": "Unity WebGL mobile and desktop development playtest",
+  "sourceCommit": "6be2e0e01e089e5174ded5239cd981117193f02c",
+  "publishedAt": "2027-01-01T13:56:02.2919804+01:00",
+  "totalBytes": 42012263,
   "files": [
     {
-      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.data.unityweb",
-      "bytes": 81537731,
-      "sha256": "FC0C8C535254BAACF4938A6BD6E8C8C1FA81E5E0282A6F21ED6706A5698114AA"
+      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.data.unityweb",
+      "bytes": 31661564,
+      "sha256": "FB7FF36746F1926155F34057C77205B722DE9A754FD43ED35ED5C480E3C489D0"
     },
     {
-      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.framework.js.unityweb",
-      "bytes": 85086,
-      "sha256": "CD1C3D87599A6B5BC75B28DA381941F45FF18D49E66472E77A354B05B344AB94"
+      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.framework.js.unityweb",
+      "bytes": 84673,
+      "sha256": "2ED4846765BF7DC8E0F6F245DE868CDCCA8591E6EA93D42771E5685F71ECCB3A"
     },
     {
-      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.loader.js",
+      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.loader.js",
       "bytes": 48818,
-      "sha256": "88DF0853B57CD37129AB74F263C1D46260D84D039DCD9EBBFC9C7BF8FBAFFAEE"
+      "sha256": "5E5BEE4AF443178DF32D7ABB96048A8046BD739E89053E85399D4AE00EEB3347"
     },
     {
-      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.wasm.unityweb",
-      "bytes": 11533687,
-      "sha256": "914595F3D2FD9D27A5B88EB15B35C7DC0EA248EBF403B36C5D95F76F508BE7E5"
+      "name": "20270101_134804_WebGL_0.5.0-test_M12Mobile.wasm.unityweb",
+      "bytes": 10217208,
+      "sha256": "BA668C597808729E946AFE721BDBF4A5524ADFF460E64AE99670C7BF59186E05"
     }
   ]
 }

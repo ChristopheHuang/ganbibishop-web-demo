@@ -37,9 +37,9 @@ const nativeDpr=window.devicePixelRatio||1;
 const largeIPhone=/iPhone|iPod/i.test(navigator.userAgent)&&Math.min(screen.width,screen.height)>=428&&Math.max(screen.width,screen.height)>=926&&nativeDpr>=3;
 const mobileDprCap=qualityMode==="balanced"?2:(qualityMode==="hd"||largeIPhone?3:2);
 const renderDpr=touchCoarse?Math.min(nativeDpr,mobileDprCap):nativeDpr;
-const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270101_183528_WebGL_0.6.1-test_M14Layout.data.unityweb",frameworkUrl:"Build/20270101_183528_WebGL_0.6.1-test_M14Layout.framework.js.unityweb",codeUrl:"Build/20270101_183528_WebGL_0.6.1-test_M14Layout.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.6.1-test",matchWebGLToCanvasSize:true};
+const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270101_195450_WebGL_0.6.2-test_M15SquarePads.data.unityweb",frameworkUrl:"Build/20270101_195450_WebGL_0.6.2-test_M15SquarePads.framework.js.unityweb",codeUrl:"Build/20270101_195450_WebGL_0.6.2-test_M15SquarePads.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.6.2-test",matchWebGLToCanvasSize:true};
 window.ganbibiReady=false;window.ganbibiError=null;
-const script=document.createElement("script");script.src="Build/20270101_183528_WebGL_0.6.1-test_M14Layout.loader.js";
+const script=document.createElement("script");script.src="Build/20270101_195450_WebGL_0.6.2-test_M15SquarePads.loader.js";
 script.onload=()=>createUnityInstance(canvas,config,p=>{
  document.querySelector("#bar").style.width=Math.round(p*100)+"%";document.querySelector("#percent").textContent=Math.round(p*100)+"%";
 }).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent=(language==="zh"?"载入失败：":"Loading failed: ")+err;});

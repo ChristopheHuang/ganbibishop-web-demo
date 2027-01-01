@@ -1,30 +1,30 @@
 {
-  "version": "0.6.1-test",
-  "build": "20270101_183528_WebGL_0.6.1-test_M14Layout",
+  "version": "0.6.2-test",
+  "build": "20270101_195450_WebGL_0.6.2-test_M15SquarePads",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "4897074b6c8cccda059ee9a5210bceeab269ab29",
-  "publishedAt": "2027-01-01T18:38:57.4269538+01:00",
-  "totalBytes": 43681266,
+  "sourceCommit": "f7234cda22f3d58193222fa6e28e435e1ba83789",
+  "publishedAt": "2027-01-01T19:59:49.8585118+01:00",
+  "totalBytes": 43680877,
   "files": [
     {
-      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.data.unityweb",
-      "bytes": 33288363,
-      "sha256": "D8BAC0BF8F4A2676C010040C3F1EA084E801CC3ABE66C7261FBADCB9B091EC1A"
+      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.data.unityweb",
+      "bytes": 33288071,
+      "sha256": "0E1DE468AC5E392E49E0B2AC938ECF2527712C8BFDF8AB46E73041C6F37F3D88"
     },
     {
-      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.framework.js.unityweb",
+      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.framework.js.unityweb",
       "bytes": 84847,
-      "sha256": "F1BB909351DF098718D64FDE18C67C1FBF0450A61C69AB425B411DF19DF930C4"
+      "sha256": "0A5F172364051458D07743BE2E5B8E88B3A86DB028A12BB8EBA1B7C9E1F3B92E"
     },
     {
-      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.loader.js",
+      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.loader.js",
       "bytes": 48818,
-      "sha256": "1C5C7CF903FE2241928547F44AF8F99BF1DFB2BD47B2C90B4FF3159B5FB44D6C"
+      "sha256": "C20928B2B25DF8FE70DB234A30237F2C9F093E0693CB854404B19368E01D1CC3"
     },
     {
-      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.wasm.unityweb",
-      "bytes": 10259238,
-      "sha256": "BBFB783FA44466C6C981EA1A238B83AEE1214E9F0008EAECA1534AA4AAA2ADDB"
+      "name": "20270101_195450_WebGL_0.6.2-test_M15SquarePads.wasm.unityweb",
+      "bytes": 10259141,
+      "sha256": "6736BDCC00B0EB6E6A579F1408E9B8E07BF3261C6064AE7A0288408126B367BC"
     }
   ]
 }

@@ -1,30 +1,30 @@
 {
-  "version": "0.3.0-test",
-  "build": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining",
+  "version": "0.4.0-test",
+  "build": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights",
   "format": "Unity WebGL 4:3 / 3:4 development playtest",
-  "sourceCommit": "6103ac5173e150fb6d89d0957062832636c4c010",
-  "publishedAt": "2027-01-01T02:16:27.5016861+01:00",
-  "totalBytes": 85512942,
+  "sourceCommit": "a9886c5b0842782a6d1fbc3abbc7d254a4026799",
+  "publishedAt": "2027-01-01T03:10:24.7002967+01:00",
+  "totalBytes": 93205322,
   "files": [
     {
-      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.data.unityweb",
-      "bytes": 73866114,
-      "sha256": "37679C4ABE0E6ED2A64A58F81563E8EBE0B756A0BB7766A35036B3D00C2F0B75"
+      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.data.unityweb",
+      "bytes": 81537731,
+      "sha256": "FC0C8C535254BAACF4938A6BD6E8C8C1FA81E5E0282A6F21ED6706A5698114AA"
     },
     {
-      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.framework.js.unityweb",
-      "bytes": 85060,
-      "sha256": "8685EF40AE65A8A9CEFC5C3154A219FA4FB9054AF89122EA8512A17EA2BBA9BB"
+      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.framework.js.unityweb",
+      "bytes": 85086,
+      "sha256": "CD1C3D87599A6B5BC75B28DA381941F45FF18D49E66472E77A354B05B344AB94"
     },
     {
-      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.loader.js",
+      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.loader.js",
       "bytes": 48818,
-      "sha256": "53330F538D8ECF2731594CA7B98E0D95A48522FA5D53F86D18235981BFC932C6"
+      "sha256": "88DF0853B57CD37129AB74F263C1D46260D84D039DCD9EBBFC9C7BF8FBAFFAEE"
     },
     {
-      "name": "20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.wasm.unityweb",
-      "bytes": 11512950,
-      "sha256": "6030AE6282B1F6AB0C034568316E01FD1B7A9A9E5F5D58A56C2DD8CA6AE84038"
+      "name": "20270101_030706_WebGL_0.4.0-test_M7_DessertLights.wasm.unityweb",
+      "bytes": 11533687,
+      "sha256": "914595F3D2FD9D27A5B88EB15B35C7DC0EA248EBF403B36C5D95F76F508BE7E5"
     }
   ]
 }

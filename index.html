@@ -22,9 +22,9 @@ body{display:block;min-height:100dvh}
 <script>
 const canvas=document.querySelector("#unity-canvas");
 const loading=document.querySelector("#loading");
-const config={dataUrl:"Build/20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.data.unityweb",frameworkUrl:"Build/20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.framework.js.unityweb",codeUrl:"Build/20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.3.0-test",matchWebGLToCanvasSize:true};
+const config={dataUrl:"Build/20270101_030706_WebGL_0.4.0-test_M7_DessertLights.data.unityweb",frameworkUrl:"Build/20270101_030706_WebGL_0.4.0-test_M7_DessertLights.framework.js.unityweb",codeUrl:"Build/20270101_030706_WebGL_0.4.0-test_M7_DessertLights.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.4.0-test",matchWebGLToCanvasSize:true};
 window.ganbibiReady=false;window.ganbibiError=null;
-const script=document.createElement("script");script.src="Build/20270101_021120_WebGL_0.3.0-test_M5_ChineseDining.loader.js";
+const script=document.createElement("script");script.src="Build/20270101_030706_WebGL_0.4.0-test_M7_DessertLights.loader.js";
 script.onload=()=>createUnityInstance(canvas,config,p=>{
  document.querySelector("#bar").style.width=Math.round(p*100)+"%";document.querySelector("#percent").textContent=Math.round(p*100)+"%";
 }).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent="载入失败："+err;});

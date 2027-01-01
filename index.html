@@ -17,24 +17,33 @@ body{display:block;min-height:100vh;min-height:100dvh}
 <body>
 <main id="game">
 <canvas id="unity-canvas" tabindex="0" aria-label="GanbibiShop 甜品店经营游戏" width="800" height="600"></canvas>
-<section id="loading"><h1>GanbibiShop</h1><p>正在准备甜品店…</p><div id="track"><div id="bar"></div></div><p id="percent">0%</p><p id="fail"></p></section>
+<section id="loading"><h1>GanbibiShop</h1><p id="loading-message">正在准备甜品店…</p><div id="track"><div id="bar"></div></div><p id="percent">0%</p><p id="fail"></p></section>
 </main>
 <script>
 const canvas=document.querySelector("#unity-canvas");
 const loading=document.querySelector("#loading");
 const touchCoarse=matchMedia("(pointer:coarse)").matches && navigator.maxTouchPoints>0;
-const qualityMode=new URLSearchParams(location.search).get("quality");
+const query=new URLSearchParams(location.search);
+const qualityMode=query.get("quality");
+const languageKey="GanbibiShop.Web.Language";
+const explicitLanguage=query.get("lang");
+let rememberedLanguage=null;try{rememberedLanguage=localStorage.getItem(languageKey)}catch(e){}
+const gdMode=query.get("platform")==="gd";
+let language=(rememberedLanguage==="en"||rememberedLanguage==="zh")?rememberedLanguage:((explicitLanguage==="en"||explicitLanguage==="zh")?explicitLanguage:(gdMode?"en":"zh"));
+window.ganbibiReadLanguage=()=>((rememberedLanguage==="en"||rememberedLanguage==="zh")||(explicitLanguage==="en"||explicitLanguage==="zh"))?(language==="zh"?1:0):(gdMode?2:-1);
+function applyLanguage(){document.documentElement.lang=language==="zh"?"zh-CN":"en";document.title=language==="zh"?"GanbibiShop · 甜品店经营模拟器（测试版）":"GanbibiShop · Cozy dessert shop (Playtest)";canvas.setAttribute("aria-label",language==="zh"?"GanbibiShop 甜品店经营游戏":"GanbibiShop dessert shop game");const message=document.querySelector("#loading-message")||loading.querySelector("p");if(message)message.textContent=language==="zh"?"正在准备甜品店…":"Preparing your dessert shop…";}
+window.ganbibiWriteLanguage=value=>{language=value==="zh"?"zh":"en";rememberedLanguage=language;try{localStorage.setItem(languageKey,language)}catch(e){}applyLanguage();};applyLanguage();
 const nativeDpr=window.devicePixelRatio||1;
 const largeIPhone=/iPhone|iPod/i.test(navigator.userAgent)&&Math.min(screen.width,screen.height)>=428&&Math.max(screen.width,screen.height)>=926&&nativeDpr>=3;
 const mobileDprCap=qualityMode==="balanced"?2:(qualityMode==="hd"||largeIPhone?3:2);
 const renderDpr=touchCoarse?Math.min(nativeDpr,mobileDprCap):nativeDpr;
-const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.data.unityweb",frameworkUrl:"Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.framework.js.unityweb",codeUrl:"Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.5.1-test",matchWebGLToCanvasSize:true};
+const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270101_175906_WebGL_0.6.0-test_M13Combined.data.unityweb",frameworkUrl:"Build/20270101_175906_WebGL_0.6.0-test_M13Combined.framework.js.unityweb",codeUrl:"Build/20270101_175906_WebGL_0.6.0-test_M13Combined.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.6.0-test",matchWebGLToCanvasSize:true};
 window.ganbibiReady=false;window.ganbibiError=null;
-const script=document.createElement("script");script.src="Build/20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.loader.js";
+const script=document.createElement("script");script.src="Build/20270101_175906_WebGL_0.6.0-test_M13Combined.loader.js";
 script.onload=()=>createUnityInstance(canvas,config,p=>{
  document.querySelector("#bar").style.width=Math.round(p*100)+"%";document.querySelector("#percent").textContent=Math.round(p*100)+"%";
-}).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent="载入失败："+err;});
-script.onerror=()=>{window.ganbibiError="loader failed";document.querySelector("#fail").style.display="block";document.querySelector("#fail").textContent="加载器请求失败，请刷新页面。";};
+}).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent=(language==="zh"?"载入失败：":"Loading failed: ")+err;});
+script.onerror=()=>{window.ganbibiError="loader failed";document.querySelector("#fail").style.display="block";document.querySelector("#fail").textContent=language==="zh"?"加载器请求失败，请刷新页面。":"Could not load the game. Please reload.";};
 document.body.appendChild(script);
 </script>
 </body></html>

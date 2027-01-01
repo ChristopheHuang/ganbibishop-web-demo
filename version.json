@@ -1,30 +1,30 @@
 {
-  "version": "0.5.1-test",
-  "build": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset",
+  "version": "0.6.0-test",
+  "build": "20270101_175906_WebGL_0.6.0-test_M13Combined",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "09452d2f6a12c8001cb608fac39a403113783acc",
-  "publishedAt": "2027-01-01T14:09:17.0609537+01:00",
-  "totalBytes": 42029134,
+  "sourceCommit": "5666c6ee69de991922e71c8f1e0e4c34c2512496",
+  "publishedAt": "2027-01-01T18:07:38.0432670+01:00",
+  "totalBytes": 43676449,
   "files": [
     {
-      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.data.unityweb",
-      "bytes": 31668059,
-      "sha256": "E86037DFD1DD99B9F2E194AFA7381F91F373DF8E83C07B1979ECBA7770E835B4"
+      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.data.unityweb",
+      "bytes": 33286890,
+      "sha256": "27E6564C7B3AC5ED55148997DD4FA1B47BE3DAE141E481F82B653B3C04766EBD"
     },
     {
-      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.framework.js.unityweb",
-      "bytes": 84677,
-      "sha256": "C4E365D6BA5ED83E9359084CBB35311BEF08C99A70106E033B27D7A26E1681EF"
+      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.framework.js.unityweb",
+      "bytes": 84847,
+      "sha256": "A3A028314CE0D2A37F3A8DE103AB9C633275BE975A46B2E6517F0263C467B72E"
     },
     {
-      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.loader.js",
+      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.loader.js",
       "bytes": 48818,
-      "sha256": "935D8D2AB11AEA27FD5EA939EBBB764AD3BB0EA4939544099E9560681EE75A36"
+      "sha256": "EA522F2187D2CB80650E16259356485E2F0B8D112DB838F221405E7E5FA08382"
     },
     {
-      "name": "20270101_140349_WebGL_0.5.1-test_M12iPhoneReset.wasm.unityweb",
-      "bytes": 10227580,
-      "sha256": "89055D9F8ADBACA62FB07482655A561B7774D55FC91BD5D9B110D4C22A9EB471"
+      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.wasm.unityweb",
+      "bytes": 10255894,
+      "sha256": "8E31D6D7A44FFFB8DEF1882914548C810D6E65A0119B197CCF8360255A9629A4"
     }
   ]
 }

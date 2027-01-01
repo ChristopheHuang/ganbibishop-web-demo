@@ -1,30 +1,30 @@
 {
-  "version": "0.6.0-test",
-  "build": "20270101_175906_WebGL_0.6.0-test_M13Combined",
+  "version": "0.6.1-test",
+  "build": "20270101_183528_WebGL_0.6.1-test_M14Layout",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "5666c6ee69de991922e71c8f1e0e4c34c2512496",
-  "publishedAt": "2027-01-01T18:07:38.0432670+01:00",
-  "totalBytes": 43676449,
+  "sourceCommit": "4897074b6c8cccda059ee9a5210bceeab269ab29",
+  "publishedAt": "2027-01-01T18:38:57.4269538+01:00",
+  "totalBytes": 43681266,
   "files": [
     {
-      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.data.unityweb",
-      "bytes": 33286890,
-      "sha256": "27E6564C7B3AC5ED55148997DD4FA1B47BE3DAE141E481F82B653B3C04766EBD"
+      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.data.unityweb",
+      "bytes": 33288363,
+      "sha256": "D8BAC0BF8F4A2676C010040C3F1EA084E801CC3ABE66C7261FBADCB9B091EC1A"
     },
     {
-      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.framework.js.unityweb",
+      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.framework.js.unityweb",
       "bytes": 84847,
-      "sha256": "A3A028314CE0D2A37F3A8DE103AB9C633275BE975A46B2E6517F0263C467B72E"
+      "sha256": "F1BB909351DF098718D64FDE18C67C1FBF0450A61C69AB425B411DF19DF930C4"
     },
     {
-      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.loader.js",
+      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.loader.js",
       "bytes": 48818,
-      "sha256": "EA522F2187D2CB80650E16259356485E2F0B8D112DB838F221405E7E5FA08382"
+      "sha256": "1C5C7CF903FE2241928547F44AF8F99BF1DFB2BD47B2C90B4FF3159B5FB44D6C"
     },
     {
-      "name": "20270101_175906_WebGL_0.6.0-test_M13Combined.wasm.unityweb",
-      "bytes": 10255894,
-      "sha256": "8E31D6D7A44FFFB8DEF1882914548C810D6E65A0119B197CCF8360255A9629A4"
+      "name": "20270101_183528_WebGL_0.6.1-test_M14Layout.wasm.unityweb",
+      "bytes": 10259238,
+      "sha256": "BBFB783FA44466C6C981EA1A238B83AEE1214E9F0008EAECA1534AA4AAA2ADDB"
     }
   ]
 }

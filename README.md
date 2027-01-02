@@ -1,5 +1,5 @@
 # GanbibiShop WebGL test
 
-Development playtest v0.7.1-test. Wall-side shop management improvements: tighter workbench and phone booth placement and unobstructed wall art. Source revision: 212b1f22b9d94586a5a1e0f5840c0762d52117c0. No production ads or platform submission.
+Development playtest v0.7.2-test. Unified product-price and capacity upgrades, faster guest traffic, new dining upgrades and carried-item interaction fixes. Source revision: e06da0d017d03c6eb82438848c12d7c1f481dca2. No production ads or platform submission.
 
 Play: https://christophehuang.github.io/ganbibishop-web-demo/

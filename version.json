@@ -1,30 +1,30 @@
 {
-  "version": "0.7.1-test",
-  "build": "20270102_022703_WebGL_0.7.1-test_M19WallFit",
+  "version": "0.7.2-test",
+  "build": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "212b1f22b9d94586a5a1e0f5840c0762d52117c0",
-  "publishedAt": "2027-01-02T02:31:27.9673842+01:00",
-  "totalBytes": 48007348,
+  "sourceCommit": "e06da0d017d03c6eb82438848c12d7c1f481dca2",
+  "publishedAt": "2027-01-02T03:36:05.7998584+01:00",
+  "totalBytes": 47788146,
   "files": [
     {
-      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.data.unityweb",
-      "bytes": 37584636,
-      "sha256": "BE1A6FE329041116DE914C1BDA0649CC9DE5C8147623423AF91DA6D89B098822"
+      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.data.unityweb",
+      "bytes": 37371018,
+      "sha256": "27E48B3BE36920CF95AA6DDFDC6901405D21FAD3D2277E5A66A6D870FE98A592"
     },
     {
-      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.framework.js.unityweb",
-      "bytes": 85407,
-      "sha256": "60E3766B25F0264F9515983813AA265634A3969F84FA10A2C133D59FFCB75433"
+      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.framework.js.unityweb",
+      "bytes": 85421,
+      "sha256": "F11802584756ABE3E851BA1571439A554C31E1DA23F26CF7207F5F68E5124236"
     },
     {
-      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.loader.js",
+      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.loader.js",
       "bytes": 48818,
-      "sha256": "DE8A0F6470991227BD6BB5BCCF7AFF60DE2883CBA15EAE45BF8B88FC1FE009C2"
+      "sha256": "058AF6177C93CEBA131FF068CCAEC9EEB32980F96C03946119108122A280DACB"
     },
     {
-      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.wasm.unityweb",
-      "bytes": 10288487,
-      "sha256": "33A795DA7C92606A6652890D1D1F56F74957623D92429E9CF75D19CBD1EAFAEB"
+      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.wasm.unityweb",
+      "bytes": 10282889,
+      "sha256": "C9C4B44B8BD1BA072474974DEF5663A051AB4F75C4177052A8E6142D33C63E48"
     }
   ]
 }

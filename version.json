@@ -1,30 +1,30 @@
 {
-  "version": "0.7.0-test",
-  "build": "20270102_020949_WebGL_0.7.0-test_M19DeliveryContractsRelease",
+  "version": "0.7.1-test",
+  "build": "20270102_022703_WebGL_0.7.1-test_M19WallFit",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "016455a6af2c9ba9f904c48e4af7ace3872e3cf9",
-  "publishedAt": "2027-01-02T02:17:53.2900832+01:00",
-  "totalBytes": 48008946,
+  "sourceCommit": "212b1f22b9d94586a5a1e0f5840c0762d52117c0",
+  "publishedAt": "2027-01-02T02:31:27.9673842+01:00",
+  "totalBytes": 48007348,
   "files": [
     {
-      "name": "20270102_020949_WebGL_0.7.0-test_M19DeliveryContractsRelease.data.unityweb",
-      "bytes": 37586068,
-      "sha256": "4B33FAD44D7896A9B68D9F87D54CB813BC78E98F2C1FC2D534FF408F2CE1B82B"
+      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.data.unityweb",
+      "bytes": 37584636,
+      "sha256": "BE1A6FE329041116DE914C1BDA0649CC9DE5C8147623423AF91DA6D89B098822"
     },
     {
-      "name": "20270102_020949_WebGL_0.7.0-test_M19DeliveryContractsRelease.framework.js.unityweb",
+      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.framework.js.unityweb",
       "bytes": 85407,
-      "sha256": "83905C024439637E0A3B8749E2B0FB3627D1D3B1E0FFBD5DF0E53FFA4EEDC78A"
+      "sha256": "60E3766B25F0264F9515983813AA265634A3969F84FA10A2C133D59FFCB75433"
     },
     {
-      "name": "20270102_020949_WebGL_0.7.0-test_M19DeliveryContractsRelease.loader.js",
+      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.loader.js",
       "bytes": 48818,
-      "sha256": "4DA068453437AD6B91A211440ABA6E4CB38CED6B6340A46010C8B1509C8F19B8"
+      "sha256": "DE8A0F6470991227BD6BB5BCCF7AFF60DE2883CBA15EAE45BF8B88FC1FE009C2"
     },
     {
-      "name": "20270102_020949_WebGL_0.7.0-test_M19DeliveryContractsRelease.wasm.unityweb",
-      "bytes": 10288653,
-      "sha256": "5015664894455D3BD26EE3B29F5F5EEBDDF03907A2BD4487D824DB58DF92A57E"
+      "name": "20270102_022703_WebGL_0.7.1-test_M19WallFit.wasm.unityweb",
+      "bytes": 10288487,
+      "sha256": "33A795DA7C92606A6652890D1D1F56F74957623D92429E9CF75D19CBD1EAFAEB"
     }
   ]
 }

@@ -1,5 +1,5 @@
 # GanbibiShop WebGL test
 
-Development playtest v0.7.4-test. Live affordability refresh, nine-tile entrance runners, luxury decor, fitted delivery helmet, faster drop-off, cream demand bubbles, safe-area HUD, Esc to dismiss. Source revision: 6fc53cc9c285ba1d9a62d49951a0363e12c62209. No production ads or platform submission.
+Development playtest v0.8.0-test. Private dressing room, three independent furniture styles, wardrobe collection, checkout stability and mobile performance improvements. Source revision: 70ba36c051df03e00e61dc72f6fefbe10460e7f9. No production ads or platform submission.
 
 Play: https://christophehuang.github.io/ganbibishop-web-demo/

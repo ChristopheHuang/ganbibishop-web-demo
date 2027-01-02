@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GanbibiShop · 离线准备</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6e5d1;color:#624a3d;font:16px/1.6 system-ui,-apple-system,sans-serif;display:grid;min-height:100vh;min-height:100dvh;place-items:center;padding:24px}main{max-width:440px;width:100%;background:#fffaf0;border:2px solid #e5b7a3;border-radius:26px;padding:27px;box-shadow:0 7px 0 #eacbb8,0 12px 30px #a77a5222;text-align:center;outline:2px dashed #e2a4b1;outline-offset:-9px}h1{font-size:27px;line-height:1.2;color:#8b5a49;margin:9px 0 15px}.icon{font-size:48px;line-height:1.2}p{margin:12px 0;font-size:15px}button,a{display:block;width:100%;text-decoration:none;font:700 16px system-ui,-apple-system,sans-serif;padding:13px;border-radius:14px;border:1px solid #80a68d;color:#345a41;background:#a7d6b3;margin-top:12px;min-height:48px}button:disabled,a[aria-disabled=true]{opacity:.5;pointer-events:none}.secondary{background:#fff4ec;color:#886058;border-color:#deb8a7}.track{height:13px;border-radius:20px;overflow:hidden;background:#e8ded2;margin:14px 0 4px}.bar{height:100%;width:0;background:#91c8a4;transition:width .2s}small{display:block;color:#896d5b;font-size:12px;line-height:1.5;margin:12px 0 0}.notice{font-weight:650;color:#647f60}.error{color:#a65549}
+</style></head>
+<body><main><div class="icon" aria-hidden="true">🥐</div><h1>把甜品店带上飞机</h1><p>起飞前下载完整游戏，断网时打开同一个 Safari 页面即可继续经营。</p>
+<p id="status" role="status" aria-live="polite" class="notice">正在检查离线资源…</p>
+<div class="track"><div class="bar" id="bar"></div></div><small id="detail">完整资源约 49.83 MB</small>
+<button id="download" disabled>下载离线资源</button><a id="play" href="./?quality=hd" aria-disabled="true">开始游戏</a>
+<a class="secondary" href="./?quality=hd">在线试玩</a>
+<small>下载完成后，建议先打开游戏，再开启飞行模式重新打开一次，确认能够离线加载。请保留网站数据及同一个 Safari 浏览器；清理缓存或系统回收网站数据后需重新下载。不需要重置存档。</small>
+</main><script>
+const BUILD="20270102_052113_WebGL_0.8.0-test_M23PrivateRoom",btn=document.querySelector("#download"),play=document.querySelector("#play"),status=document.querySelector("#status"),detail=document.querySelector("#detail"),bar=document.querySelector("#bar");
+let worker=null,running=false;
+function setStatus(text,bad=false){status.textContent=text;status.className=bad?"error":"notice"}
+function ask(type,onEvent){return new Promise((resolve,reject)=>{if(!worker){reject(Error("离线功能无法启动"));return;}const channel=new MessageChannel(),timer=setTimeout(()=>{channel.port1.close();reject(Error("连接超时，请重试"));},type==="prepare"?360000:10000);channel.port1.onmessage=e=>{const m=e.data;if(m.type==="progress"){onEvent?.(m);return;}clearTimeout(timer);channel.port1.close();m.type==="error"?reject(Error(m.message)):resolve(m);};worker.postMessage({type},[channel.port2]);})}
+function render(snapshot){
+ if(snapshot){play.setAttribute("aria-disabled","false");bar.style.width="100%";detail.textContent="已保存 "+(snapshot.bytes/1000000).toFixed(2)+" MB";if(snapshot.build===BUILD){setStatus("✓ 已准备好，断网也能玩");btn.textContent="离线资源已下载";btn.disabled=true;}else{setStatus("已有可离线版本，可联网更新");btn.textContent="更新离线资源";btn.disabled=!navigator.onLine;}return;}
+ setStatus("尚未下载离线资源");btn.disabled=!navigator.onLine;btn.textContent="下载离线资源";
+}
+async function setup(){
+ if(!("serviceWorker"in navigator)||!window.isSecureContext){setStatus("当前浏览器不支持离线缓存，请使用 Safari 或 Chrome。",true);return;}
+ try{
+  const reg=await navigator.serviceWorker.getRegistration("./")||await navigator.serviceWorker.register("./sw.js",{scope:"./",updateViaCache:"none"});
+  if(navigator.onLine)try{await reg.update()}catch(_){}
+  await navigator.serviceWorker.ready;worker=reg.active;
+  // If a deploy changed the service worker, wait for the newest activated worker.
+  for(let i=0;i<20;i++){worker=reg.active;const r=await ask("status");if(r.workerBuild===BUILD||!navigator.onLine||i===19){render(r.snapshot);return;}await new Promise(r=>setTimeout(r,300));}
+ }catch(e){setStatus("离线功能启动失败："+e.message,true);}
+}
+btn.addEventListener("click",async()=>{
+ if(running)return;running=true;btn.disabled=true;setStatus("正在下载，请保持页面打开…");bar.style.width="0%";
+ try{try{await navigator.storage?.persist?.()}catch(_){}const r=await ask("prepare",p=>{bar.style.width=Math.round(100*p.count/p.total)+"%";detail.textContent="已保存 "+(p.bytes/1000000).toFixed(2)+" MB · "+p.count+"/"+p.total;});render(r);}
+ catch(e){setStatus("未下载完成："+e.message,true);btn.disabled=false;}finally{running=false;}
+});
+window.addEventListener("online",()=>{if(!running)setup()});setup();
+</script></body></html>

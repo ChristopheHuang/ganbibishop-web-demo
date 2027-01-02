@@ -1,30 +1,30 @@
 {
-  "version": "0.7.4-test",
-  "build": "20270102_040733_WebGL_0.7.4-test_M22Hotfix",
+  "version": "0.8.0-test",
+  "build": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "6fc53cc9c285ba1d9a62d49951a0363e12c62209",
-  "publishedAt": "2027-01-02T04:13:09.6414223+01:00",
-  "totalBytes": 47644773,
+  "sourceCommit": "70ba36c051df03e00e61dc72f6fefbe10460e7f9",
+  "publishedAt": "2027-01-02T05:26:42.2593609+01:00",
+  "totalBytes": 49834405,
   "files": [
     {
-      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.data.unityweb",
-      "bytes": 37222574,
-      "sha256": "73EBFDF3B510C6D7BADC11DF9FDF2DE9FA2A1266BD8196786A9C25663EDD7667"
+      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.data.unityweb",
+      "bytes": 39403879,
+      "sha256": "BEE477E3C911E5B04C70283A64A97CA7E725AEEC335C9C8B31036D5B0A1C78B9"
     },
     {
-      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.framework.js.unityweb",
-      "bytes": 85421,
-      "sha256": "7B3F9D1927B168B8A5A165D504FA87A1C8FFF92A1FC43429D60344467F705C9A"
+      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.framework.js.unityweb",
+      "bytes": 85468,
+      "sha256": "15D5815B03B5627D516098C3931ED7FE38BE56B574C73F79291B70E0CF10D3FC"
     },
     {
-      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.loader.js",
+      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.loader.js",
       "bytes": 48818,
-      "sha256": "407DC048B143CA28CBBA20FE7B57264ADD89C5A2E9C3F998243AFCEAE2C6CCAA"
+      "sha256": "12C29412ED436D635B2E1D1F1A687D7BC7E134EBB14DCB49B3BD00CB0C87D11A"
     },
     {
-      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.wasm.unityweb",
-      "bytes": 10287960,
-      "sha256": "46696949477EE28A14F407171CB15BDC3BE002EBC26C318A5CE2761FACA2CB21"
+      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.wasm.unityweb",
+      "bytes": 10296240,
+      "sha256": "E9EA724FD5A4FD5E2EC6A859399FF3360083718ADFE7A2F51DB4EBC5727D152E"
     }
   ]
 }

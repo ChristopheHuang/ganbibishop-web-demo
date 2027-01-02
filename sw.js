@@ -1,6 +1,6 @@
 /* GanbibiShop: opt-in, atomic offline snapshots. Never intercept version checks. */
-const BUILD = "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom";
-const ASSETS = [{"bytes":48818,"path":"Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.loader.js"},{"bytes":39403879,"path":"Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.data.unityweb"},{"bytes":85468,"path":"Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.framework.js.unityweb"},{"bytes":10296240,"path":"Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.wasm.unityweb"}];
+const BUILD = "20270102_053344_WebGL_0.8.1-test_M23PrivateRoom";
+const ASSETS = [{"bytes":48818,"path":"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.loader.js"},{"bytes":39401618,"path":"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.data.unityweb"},{"bytes":85468,"path":"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.framework.js.unityweb"},{"bytes":10297067,"path":"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.wasm.unityweb"}];
 const ROOT = new URL(self.registration.scope);
 const PREFIX = "ganbibi-offline:" + ROOT.pathname + ":";
 const META = PREFIX + "meta-v1";

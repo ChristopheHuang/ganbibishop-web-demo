@@ -1,30 +1,30 @@
 {
-  "version": "0.8.0-test",
-  "build": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom",
+  "version": "0.8.1-test",
+  "build": "20270102_053344_WebGL_0.8.1-test_M23PrivateRoom",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "70ba36c051df03e00e61dc72f6fefbe10460e7f9",
-  "publishedAt": "2027-01-02T05:26:42.2593609+01:00",
-  "totalBytes": 49834405,
+  "sourceCommit": "25a4c3c0a15108b5481bb5f9b60a9656e9a8f72e",
+  "publishedAt": "2027-01-02T05:39:43.1100482+01:00",
+  "totalBytes": 49832971,
   "files": [
     {
-      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.data.unityweb",
-      "bytes": 39403879,
-      "sha256": "BEE477E3C911E5B04C70283A64A97CA7E725AEEC335C9C8B31036D5B0A1C78B9"
+      "name": "20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.data.unityweb",
+      "bytes": 39401618,
+      "sha256": "832CCA88C27A7DEA82D40497B9EBA799D565337B08C3C1BD7AF60A99E48AB395"
     },
     {
-      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.framework.js.unityweb",
+      "name": "20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.framework.js.unityweb",
       "bytes": 85468,
-      "sha256": "15D5815B03B5627D516098C3931ED7FE38BE56B574C73F79291B70E0CF10D3FC"
+      "sha256": "01955A3B68C8947682329E5814682002873633E50BEF1A24575C5C4552F91511"
     },
     {
-      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.loader.js",
+      "name": "20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.loader.js",
       "bytes": 48818,
-      "sha256": "12C29412ED436D635B2E1D1F1A687D7BC7E134EBB14DCB49B3BD00CB0C87D11A"
+      "sha256": "246F085E42CB3CC67677D03E5962B7B81052996CF62955F80E4E12E55717A7EE"
     },
     {
-      "name": "20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.wasm.unityweb",
-      "bytes": 10296240,
-      "sha256": "E9EA724FD5A4FD5E2EC6A859399FF3360083718ADFE7A2F51DB4EBC5727D152E"
+      "name": "20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.wasm.unityweb",
+      "bytes": 10297067,
+      "sha256": "DD6520DB6FFC114C3A79812826D919893363C758A097BD0A53725FCEC199B168"
     }
   ]
 }

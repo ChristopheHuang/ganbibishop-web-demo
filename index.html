@@ -13,6 +13,8 @@ body{display:block;min-height:100vh;min-height:100dvh}
 #track{height:13px;border-radius:20px;overflow:hidden;background:#eadbca}#bar{height:100%;background:#82bc9a;border-radius:20px;width:0;transition:width .1s}
 #fail{display:none;color:#a75648;font-size:13px}
 #offline-entry{color:#607f65;font-size:13px;text-decoration:underline;margin-top:3px}
+#ganbibi-offline-toggle{position:absolute;z-index:6;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));min-height:36px;border:1px solid #d5b69a;border-radius:20px;padding:7px 13px;background:#fff8eeeb;color:#63866b;font:650 13px system-ui,-apple-system,sans-serif;box-shadow:0 2px 6px #735c4230;touch-action:manipulation}
+#ganbibi-offline-toggle[hidden]{display:none}
 #ganbibi-update-notice{position:absolute;z-index:8;top:calc(env(safe-area-inset-top,0px) + 72px);left:max(8px,env(safe-area-inset-left,0px));right:max(8px,env(safe-area-inset-right,0px));margin:auto;max-width:380px;box-sizing:border-box;padding:12px 13px 10px;border:2px solid #6f9e89;border-radius:16px;background:#fff8ee;color:#3d5d50;box-shadow:0 4px 0 #91b6a4,0 6px 15px #32534330;display:grid;grid-template-columns:30px minmax(0,1fr);gap:5px 9px;user-select:none;touch-action:manipulation}
 #ganbibi-update-notice[hidden]{display:none}
 #ganbibi-update-star{grid-row:1/3;align-self:start;border-radius:9px;background:#f0d47a;color:#796026;font-size:23px;font-weight:800;line-height:30px;text-align:center;width:30px;height:30px}
@@ -30,7 +32,7 @@ body{display:block;min-height:100vh;min-height:100dvh}
 <canvas id="unity-canvas" tabindex="0" aria-label="GanbibiShop 甜品店经营游戏" width="800" height="600"></canvas>
 <section id="loading"><h1>GanbibiShop</h1><p id="loading-message">正在准备甜品店…</p><div id="track"><div id="bar"></div></div><p id="percent">0%</p><p id="fail"></p><a id="offline-entry" href="offline.html">准备离线游玩</a></section>
 <aside id="ganbibi-update-notice" role="status" aria-live="polite" hidden><span id="ganbibi-update-star" aria-hidden="true">↑</span><strong id="ganbibi-update-title"></strong><div id="ganbibi-update-text"></div><div id="ganbibi-update-actions"><button id="ganbibi-update-later" type="button"></button><button id="ganbibi-update-refresh" type="button"></button></div></aside>
-</main>
+<button id="ganbibi-offline-toggle" type="button" hidden>↓ 离线</button></main>
 <script>
 const canvas=document.querySelector("#unity-canvas");
 const loading=document.querySelector("#loading");
@@ -45,24 +47,40 @@ if(gdMode)document.querySelector("#offline-entry").hidden=true;
 let language=(rememberedLanguage==="en"||rememberedLanguage==="zh")?rememberedLanguage:((explicitLanguage==="en"||explicitLanguage==="zh")?explicitLanguage:(gdMode?"en":"zh"));
 window.ganbibiReadLanguage=()=>((rememberedLanguage==="en"||rememberedLanguage==="zh")||(explicitLanguage==="en"||explicitLanguage==="zh"))?(language==="zh"?1:0):(gdMode?2:-1);
 function applyLanguage(){document.querySelector("#offline-entry").textContent=language==="zh"?"准备离线游玩":"Prepare for offline play";document.documentElement.lang=language==="zh"?"zh-CN":"en";document.title=language==="zh"?"GanbibiShop · 甜品店经营模拟器（测试版）":"GanbibiShop · Cozy dessert shop (Playtest)";canvas.setAttribute("aria-label",language==="zh"?"GanbibiShop 甜品店经营游戏":"GanbibiShop dessert shop game");const message=document.querySelector("#loading-message")||loading.querySelector("p");if(message)message.textContent=language==="zh"?"正在准备甜品店…":"Preparing your dessert shop…";}
-window.ganbibiWriteLanguage=value=>{language=value==="zh"?"zh":"en";rememberedLanguage=language;try{localStorage.setItem(languageKey,language)}catch(e){}applyLanguage();window.GanbibiWebUpdateNotice?.languageChanged();};applyLanguage();
+window.ganbibiWriteLanguage=value=>{language=value==="zh"?"zh":"en";rememberedLanguage=language;try{localStorage.setItem(languageKey,language)}catch(e){}applyLanguage();window.GanbibiWebUpdateNotice?.languageChanged();window.GanbibiOffline?.languageChanged();};applyLanguage();
 const nativeDpr=window.devicePixelRatio||1;
 const largeIPhone=/iPhone|iPod/i.test(navigator.userAgent)&&Math.min(screen.width,screen.height)>=428&&Math.max(screen.width,screen.height)>=926&&nativeDpr>=3;
 const mobileDprCap=qualityMode==="balanced"?2:(qualityMode==="hd"||largeIPhone?3:2);
 const renderDpr=touchCoarse?Math.min(nativeDpr,mobileDprCap):nativeDpr;
-const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.data.unityweb",frameworkUrl:"Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.framework.js.unityweb",codeUrl:"Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.8.0-test",matchWebGLToCanvasSize:true};
+const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.data.unityweb",frameworkUrl:"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.framework.js.unityweb",codeUrl:"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.8.1-test",matchWebGLToCanvasSize:true};
 window.ganbibiReady=false;window.ganbibiError=null;
-const script=document.createElement("script");script.src="Build/20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.loader.js";
+const script=document.createElement("script");script.src="Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.loader.js";
 script.onload=()=>createUnityInstance(canvas,config,p=>{
  document.querySelector("#bar").style.width=Math.round(p*100)+"%";document.querySelector("#percent").textContent=Math.round(p*100)+"%";
-}).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";window.GanbibiWebUpdateNotice?.start();}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent=(language==="zh"?"载入失败：":"Loading failed: ")+err;});
+}).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";window.GanbibiWebUpdateNotice?.start();window.GanbibiOffline?.showButton();}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent=(language==="zh"?"载入失败：":"Loading failed: ")+err;});
 script.onerror=()=>{window.ganbibiError="loader failed";document.querySelector("#fail").style.display="block";document.querySelector("#fail").textContent=language==="zh"?"加载器请求失败，请刷新页面。":"Could not load the game. Please reload.";};
 document.body.appendChild(script);
+</script>
+<script id="ganbibi-offline-entry-script">
+(function(){
+ if(new URLSearchParams(location.search).get("platform")==="gd")return;
+ const trigger=document.querySelector("#ganbibi-offline-toggle");
+ if(!trigger||!("serviceWorker" in navigator)||!window.isSecureContext)return;
+ let busy=false;
+ function lang(){trigger.textContent=document.documentElement.lang==="en"?"↓ Offline":"↓ 离线";}
+ function go(){const dest=new URL("offline.html",location.href);const query=new URLSearchParams(location.search);for(const key of ["quality","lang"])if(query.has(key))dest.searchParams.set(key,query.get(key));location.assign(dest.href);}
+ trigger.addEventListener("click",()=>{
+  if(busy)return;if(!window.ganbibiReady){go();return;}busy=true;trigger.disabled=true;trigger.textContent=document.documentElement.lang==="en"?"Saving…":"保存中…";
+  let timer;const ready=ok=>{clearTimeout(timer);if(window.ganbibiWebUpdateSaveReady===ready)delete window.ganbibiWebUpdateSaveReady;if(ok===true){go();return;}try{window.unityInstance?.SendMessage("GanbibiShop V1 M1 Carry","CancelWebUpdate");}catch(_){}busy=false;trigger.disabled=false;trigger.textContent=document.documentElement.lang==="en"?"Try offline again":"重试离线";};
+  window.ganbibiWebUpdateSaveReady=ready;timer=setTimeout(()=>ready(false),8000);try{window.unityInstance.SendMessage("GanbibiShop V1 M1 Carry","SaveForWebUpdate");}catch(_){ready(false);}
+ });
+ window.GanbibiOffline={showButton(){trigger.hidden=false;},languageChanged:lang};lang();if(window.ganbibiReady)trigger.hidden=false;
+})();
 </script>
 <script id="ganbibi-web-update-script">
 (function(){
  'use strict';
- const current='20270102_052113_WebGL_0.8.0-test_M23PrivateRoom.loader.js'.replace(/\.loader\.js$/,'');
+ const current='20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.loader.js'.replace(/\.loader\.js$/,'');
  const validBuild=x=>typeof x==='string'&&/^\d{8}_\d{6}_WebGL_[0-9A-Za-z._-]+$/.test(x);
  const validCommit=x=>typeof x==='string'&&/^[0-9a-f]{7,40}$/i.test(x);
  // Development Pages only. No external update requests inside GD or packaged versions.

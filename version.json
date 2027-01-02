@@ -1,30 +1,30 @@
 {
-  "version": "0.8.2-test",
-  "build": "20270102_060239_WebGL_0.8.2-test_M23PrivateRoom",
+  "version": "0.8.3-test",
+  "build": "20270102_070112_WebGL_0.8.3-test_M23PrivateRoom",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "9b0a734bc1b872b9378ffeda7a47eb8f7dfce065",
-  "publishedAt": "2027-01-02T06:04:29.8662597+01:00",
-  "totalBytes": 49614653,
+  "sourceCommit": "61aa99b9e5c6679c024374d8d8fd629db93aba1b",
+  "publishedAt": "2027-01-02T07:05:35.9657109+01:00",
+  "totalBytes": 49349253,
   "files": [
     {
-      "name": "20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.data.unityweb",
-      "bytes": 39149614,
-      "sha256": "A2DEC9D0C7395AD1590275AB1D2A84BA9F862C72C9EF6CD832AEC52C6D035554"
+      "name": "20270102_070112_WebGL_0.8.3-test_M23PrivateRoom.data.unityweb",
+      "bytes": 38895430,
+      "sha256": "DA5F619A98E70CE74E1F3A3D4A05D438B4C178096B3E533E28CFDA8381F58EC7"
     },
     {
-      "name": "20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.framework.js.unityweb",
-      "bytes": 85496,
-      "sha256": "11BB9EE9F4B5EAF81664E8ADE406264BFF794A369CEF4253824E8974164E033D"
+      "name": "20270102_070112_WebGL_0.8.3-test_M23PrivateRoom.framework.js.unityweb",
+      "bytes": 85493,
+      "sha256": "5584D08F9001867757EEDFB76BE877A642076F99626D7944E72946E0A1229259"
     },
     {
-      "name": "20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.loader.js",
+      "name": "20270102_070112_WebGL_0.8.3-test_M23PrivateRoom.loader.js",
       "bytes": 48818,
-      "sha256": "8B78EED9B55E97091B4D672D5EE57C87A947FDEA2972A069EE3A89B79C34DD72"
+      "sha256": "CCD3B109E44FC1C08C87A3CDB07CC0D87D0610450FC3A6999076DB86A150CFF3"
     },
     {
-      "name": "20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.wasm.unityweb",
-      "bytes": 10330725,
-      "sha256": "16F2C01E275D87AE011FAC316E94A39FABC7B0B3C46F1766396D13226E0E4A87"
+      "name": "20270102_070112_WebGL_0.8.3-test_M23PrivateRoom.wasm.unityweb",
+      "bytes": 10319512,
+      "sha256": "BFFAFC10740C716F8C4FE108D4274C5368F741B218761294A291B803E4F723CA"
     }
   ]
 }

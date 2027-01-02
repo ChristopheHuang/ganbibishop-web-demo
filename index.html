@@ -52,9 +52,9 @@ const nativeDpr=window.devicePixelRatio||1;
 const largeIPhone=/iPhone|iPod/i.test(navigator.userAgent)&&Math.min(screen.width,screen.height)>=428&&Math.max(screen.width,screen.height)>=926&&nativeDpr>=3;
 const mobileDprCap=qualityMode==="balanced"?2:(qualityMode==="hd"||largeIPhone?3:2);
 const renderDpr=touchCoarse?Math.min(nativeDpr,mobileDprCap):nativeDpr;
-const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.data.unityweb",frameworkUrl:"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.framework.js.unityweb",codeUrl:"Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.8.1-test",matchWebGLToCanvasSize:true};
+const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.data.unityweb",frameworkUrl:"Build/20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.framework.js.unityweb",codeUrl:"Build/20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.8.2-test",matchWebGLToCanvasSize:true};
 window.ganbibiReady=false;window.ganbibiError=null;
-const script=document.createElement("script");script.src="Build/20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.loader.js";
+const script=document.createElement("script");script.src="Build/20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.loader.js";
 script.onload=()=>createUnityInstance(canvas,config,p=>{
  document.querySelector("#bar").style.width=Math.round(p*100)+"%";document.querySelector("#percent").textContent=Math.round(p*100)+"%";
 }).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";window.GanbibiWebUpdateNotice?.start();window.GanbibiOffline?.showButton();}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent=(language==="zh"?"载入失败：":"Loading failed: ")+err;});
@@ -80,7 +80,7 @@ document.body.appendChild(script);
 <script id="ganbibi-web-update-script">
 (function(){
  'use strict';
- const current='20270102_053344_WebGL_0.8.1-test_M23PrivateRoom.loader.js'.replace(/\.loader\.js$/,'');
+ const current='20270102_060239_WebGL_0.8.2-test_M23PrivateRoom.loader.js'.replace(/\.loader\.js$/,'');
  const validBuild=x=>typeof x==='string'&&/^\d{8}_\d{6}_WebGL_[0-9A-Za-z._-]+$/.test(x);
  const validCommit=x=>typeof x==='string'&&/^[0-9a-f]{7,40}$/i.test(x);
  // Development Pages only. No external update requests inside GD or packaged versions.

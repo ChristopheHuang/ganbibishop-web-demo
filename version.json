@@ -1,30 +1,30 @@
 {
-  "version": "0.7.3-test",
-  "build": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes",
+  "version": "0.7.4-test",
+  "build": "20270102_040733_WebGL_0.7.4-test_M22Hotfix",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "44eb03bf021dbc24b6364e741ad073423975c7bb",
-  "publishedAt": "2027-01-02T03:48:17.0509202+01:00",
-  "totalBytes": 47790210,
+  "sourceCommit": "6fc53cc9c285ba1d9a62d49951a0363e12c62209",
+  "publishedAt": "2027-01-02T04:13:09.6414223+01:00",
+  "totalBytes": 47644773,
   "files": [
     {
-      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.data.unityweb",
-      "bytes": 37368603,
-      "sha256": "9DD03242B28384962794AEBC520F66A36AE7A76A769CAFDF278D5A58FFDFE76A"
+      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.data.unityweb",
+      "bytes": 37222574,
+      "sha256": "73EBFDF3B510C6D7BADC11DF9FDF2DE9FA2A1266BD8196786A9C25663EDD7667"
     },
     {
-      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.framework.js.unityweb",
+      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.framework.js.unityweb",
       "bytes": 85421,
-      "sha256": "5C2FC7BFB2AD8CCA81C3B41E0A198AEB4A3EE2670B670F66661247744E24E891"
+      "sha256": "7B3F9D1927B168B8A5A165D504FA87A1C8FFF92A1FC43429D60344467F705C9A"
     },
     {
-      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.loader.js",
+      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.loader.js",
       "bytes": 48818,
-      "sha256": "254CE6A8D9EE02991728C397A54014B1192342D87838566A6F0E447C1AC4F914"
+      "sha256": "407DC048B143CA28CBBA20FE7B57264ADD89C5A2E9C3F998243AFCEAE2C6CCAA"
     },
     {
-      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.wasm.unityweb",
-      "bytes": 10287368,
-      "sha256": "F839C50DA65C0C89387291369513ABD00A56B80AFADC2A04CE26FD799DD775B8"
+      "name": "20270102_040733_WebGL_0.7.4-test_M22Hotfix.wasm.unityweb",
+      "bytes": 10287960,
+      "sha256": "46696949477EE28A14F407171CB15BDC3BE002EBC26C318A5CE2761FACA2CB21"
     }
   ]
 }

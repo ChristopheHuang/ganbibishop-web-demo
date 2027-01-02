@@ -1,5 +1,5 @@
 # GanbibiShop WebGL test
 
-Development playtest v0.7.3-test. Three-column display stock, unified entrance runners, directional leg layering, door glass and player visibility, animated greeters. Source revision: 44eb03bf021dbc24b6364e741ad073423975c7bb. No production ads or platform submission.
+Development playtest v0.7.4-test. Live affordability refresh, nine-tile entrance runners, luxury decor, fitted delivery helmet, faster drop-off, cream demand bubbles, safe-area HUD, Esc to dismiss. Source revision: 6fc53cc9c285ba1d9a62d49951a0363e12c62209. No production ads or platform submission.
 
 Play: https://christophehuang.github.io/ganbibishop-web-demo/

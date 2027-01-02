@@ -1,30 +1,30 @@
 {
-  "version": "0.7.2-test",
-  "build": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth",
+  "version": "0.7.3-test",
+  "build": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "e06da0d017d03c6eb82438848c12d7c1f481dca2",
-  "publishedAt": "2027-01-02T03:36:05.7998584+01:00",
-  "totalBytes": 47788146,
+  "sourceCommit": "44eb03bf021dbc24b6364e741ad073423975c7bb",
+  "publishedAt": "2027-01-02T03:48:17.0509202+01:00",
+  "totalBytes": 47790210,
   "files": [
     {
-      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.data.unityweb",
-      "bytes": 37371018,
-      "sha256": "27E48B3BE36920CF95AA6DDFDC6901405D21FAD3D2277E5A66A6D870FE98A592"
+      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.data.unityweb",
+      "bytes": 37368603,
+      "sha256": "9DD03242B28384962794AEBC520F66A36AE7A76A769CAFDF278D5A58FFDFE76A"
     },
     {
-      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.framework.js.unityweb",
+      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.framework.js.unityweb",
       "bytes": 85421,
-      "sha256": "F11802584756ABE3E851BA1571439A554C31E1DA23F26CF7207F5F68E5124236"
+      "sha256": "5C2FC7BFB2AD8CCA81C3B41E0A198AEB4A3EE2670B670F66661247744E24E891"
     },
     {
-      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.loader.js",
+      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.loader.js",
       "bytes": 48818,
-      "sha256": "058AF6177C93CEBA131FF068CCAEC9EEB32980F96C03946119108122A280DACB"
+      "sha256": "254CE6A8D9EE02991728C397A54014B1192342D87838566A6F0E447C1AC4F914"
     },
     {
-      "name": "20270102_032713_WebGL_0.7.2-test_M20ShopGrowth.wasm.unityweb",
-      "bytes": 10282889,
-      "sha256": "C9C4B44B8BD1BA072474974DEF5663A051AB4F75C4177052A8E6142D33C63E48"
+      "name": "20270102_034242_WebGL_0.7.3-test_M21VisualFixes.wasm.unityweb",
+      "bytes": 10287368,
+      "sha256": "F839C50DA65C0C89387291369513ABD00A56B80AFADC2A04CE26FD799DD775B8"
     }
   ]
 }

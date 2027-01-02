@@ -1,30 +1,30 @@
 {
-  "version": "0.6.3-test",
-  "build": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads",
+  "version": "0.6.4-test",
+  "build": "20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish",
   "format": "Unity WebGL mobile and desktop development playtest",
-  "sourceCommit": "3d34567923c640e9d5e443f883b3cff78bb95de7",
-  "publishedAt": "2027-01-01T20:25:05.0040161+01:00",
-  "totalBytes": 43680690,
+  "sourceCommit": "a4be36793f2ed7572b99f8f5ed07e4ac091e8564",
+  "publishedAt": "2027-01-02T01:06:27.3237763+01:00",
+  "totalBytes": 43682194,
   "files": [
     {
-      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.data.unityweb",
-      "bytes": 33288097,
-      "sha256": "442FF50D52953E3C5B1BDEC3845127D47B2CBC3EE8B5B56D7495EDA1EBE09CBD"
+      "name": "20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.data.unityweb",
+      "bytes": 33287911,
+      "sha256": "56DD5B1AAA95050222278AD3BA06D4D227837FAB877784D8258478AF48233C86"
     },
     {
-      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.framework.js.unityweb",
-      "bytes": 84847,
-      "sha256": "567110AAE6D3D077607AABD2F501626606D3536BA0FBE1F3AC6C7383AC354E6C"
+      "name": "20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.framework.js.unityweb",
+      "bytes": 85346,
+      "sha256": "6B18F55C67AA21DBE461507EECBEAEF8AD2C47BFCC91CCEFCACE22087DEB41A8"
     },
     {
-      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.loader.js",
+      "name": "20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.loader.js",
       "bytes": 48818,
-      "sha256": "CF4F602AF3811ACE3980EA39233664F4F55481D39089F65A6152E4E7972B9363"
+      "sha256": "88D8F8E58204AF7A80ADE901219E81BFA251819BE1E2ABEC6A12F21ECD8B4164"
     },
     {
-      "name": "20270101_202127_WebGL_0.6.3-test_M16AlignedPads.wasm.unityweb",
-      "bytes": 10258928,
-      "sha256": "2BE5BEBDB03A83A5079F301EF275E833BF6062D05B3FC1C9821C51DA00C513B5"
+      "name": "20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.wasm.unityweb",
+      "bytes": 10260119,
+      "sha256": "4ABC9893608CDB7D73BE56022AC8EB68CD33DF29197A5B45E8C3615DADFBD0DF"
     }
   ]
 }

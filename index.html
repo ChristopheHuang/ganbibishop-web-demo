@@ -12,12 +12,23 @@ body{display:block;min-height:100vh;min-height:100dvh}
 #loading h1{font-size:clamp(22px,6vw,32px);margin:0;font-weight:700}#loading p{margin:0;font-size:14px;line-height:1.55}
 #track{height:13px;border-radius:20px;overflow:hidden;background:#eadbca}#bar{height:100%;background:#82bc9a;border-radius:20px;width:0;transition:width .1s}
 #fail{display:none;color:#a75648;font-size:13px}
+#ganbibi-update-notice{position:absolute;z-index:8;top:calc(env(safe-area-inset-top,0px) + 72px);left:max(8px,env(safe-area-inset-left,0px));right:max(8px,env(safe-area-inset-right,0px));margin:auto;max-width:380px;box-sizing:border-box;padding:12px 13px 10px;border:2px solid #6f9e89;border-radius:16px;background:#fff8ee;color:#3d5d50;box-shadow:0 4px 0 #91b6a4,0 6px 15px #32534330;display:grid;grid-template-columns:30px minmax(0,1fr);gap:5px 9px;user-select:none;touch-action:manipulation}
+#ganbibi-update-notice[hidden]{display:none}
+#ganbibi-update-star{grid-row:1/3;align-self:start;border-radius:9px;background:#f0d47a;color:#796026;font-size:23px;font-weight:800;line-height:30px;text-align:center;width:30px;height:30px}
+#ganbibi-update-title{font-size:16px;font-weight:750;line-height:1.2}
+#ganbibi-update-text{font-size:12px;line-height:1.4;overflow-wrap:anywhere;color:#536d60}
+#ganbibi-update-actions{grid-column:2;display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap;margin-top:3px}
+#ganbibi-update-actions button{font:600 13px system-ui,-apple-system,sans-serif;border:1px solid #83a892;padding:7px 12px;border-radius:10px;background:#edf5ee;color:#4f6e5e;min-height:40px}
+#ganbibi-update-actions button#ganbibi-update-refresh{background:#9cd5ac;color:#264f37;border-color:#70a584}
+#ganbibi-update-actions button:disabled{opacity:.52;cursor:default}
+#ganbibi-update-actions button:focus-visible{outline:2px solid #4d876b;outline-offset:2px}
 </style>
 </head>
 <body>
 <main id="game">
 <canvas id="unity-canvas" tabindex="0" aria-label="GanbibiShop 甜品店经营游戏" width="800" height="600"></canvas>
 <section id="loading"><h1>GanbibiShop</h1><p id="loading-message">正在准备甜品店…</p><div id="track"><div id="bar"></div></div><p id="percent">0%</p><p id="fail"></p></section>
+<aside id="ganbibi-update-notice" role="status" aria-live="polite" hidden><span id="ganbibi-update-star" aria-hidden="true">↑</span><strong id="ganbibi-update-title"></strong><div id="ganbibi-update-text"></div><div id="ganbibi-update-actions"><button id="ganbibi-update-later" type="button"></button><button id="ganbibi-update-refresh" type="button"></button></div></aside>
 </main>
 <script>
 const canvas=document.querySelector("#unity-canvas");
@@ -32,18 +43,93 @@ const gdMode=query.get("platform")==="gd";
 let language=(rememberedLanguage==="en"||rememberedLanguage==="zh")?rememberedLanguage:((explicitLanguage==="en"||explicitLanguage==="zh")?explicitLanguage:(gdMode?"en":"zh"));
 window.ganbibiReadLanguage=()=>((rememberedLanguage==="en"||rememberedLanguage==="zh")||(explicitLanguage==="en"||explicitLanguage==="zh"))?(language==="zh"?1:0):(gdMode?2:-1);
 function applyLanguage(){document.documentElement.lang=language==="zh"?"zh-CN":"en";document.title=language==="zh"?"GanbibiShop · 甜品店经营模拟器（测试版）":"GanbibiShop · Cozy dessert shop (Playtest)";canvas.setAttribute("aria-label",language==="zh"?"GanbibiShop 甜品店经营游戏":"GanbibiShop dessert shop game");const message=document.querySelector("#loading-message")||loading.querySelector("p");if(message)message.textContent=language==="zh"?"正在准备甜品店…":"Preparing your dessert shop…";}
-window.ganbibiWriteLanguage=value=>{language=value==="zh"?"zh":"en";rememberedLanguage=language;try{localStorage.setItem(languageKey,language)}catch(e){}applyLanguage();};applyLanguage();
+window.ganbibiWriteLanguage=value=>{language=value==="zh"?"zh":"en";rememberedLanguage=language;try{localStorage.setItem(languageKey,language)}catch(e){}applyLanguage();window.GanbibiWebUpdateNotice?.languageChanged();};applyLanguage();
 const nativeDpr=window.devicePixelRatio||1;
 const largeIPhone=/iPhone|iPod/i.test(navigator.userAgent)&&Math.min(screen.width,screen.height)>=428&&Math.max(screen.width,screen.height)>=926&&nativeDpr>=3;
 const mobileDprCap=qualityMode==="balanced"?2:(qualityMode==="hd"||largeIPhone?3:2);
 const renderDpr=touchCoarse?Math.min(nativeDpr,mobileDprCap):nativeDpr;
-const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270101_202127_WebGL_0.6.3-test_M16AlignedPads.data.unityweb",frameworkUrl:"Build/20270101_202127_WebGL_0.6.3-test_M16AlignedPads.framework.js.unityweb",codeUrl:"Build/20270101_202127_WebGL_0.6.3-test_M16AlignedPads.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.6.3-test",matchWebGLToCanvasSize:true};
+const config={devicePixelRatio:renderDpr,dataUrl:"Build/20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.data.unityweb",frameworkUrl:"Build/20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.framework.js.unityweb",codeUrl:"Build/20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"GanbibiShop",productName:"GanbibiShop",productVersion:"0.6.4-test",matchWebGLToCanvasSize:true};
 window.ganbibiReady=false;window.ganbibiError=null;
-const script=document.createElement("script");script.src="Build/20270101_202127_WebGL_0.6.3-test_M16AlignedPads.loader.js";
+const script=document.createElement("script");script.src="Build/20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.loader.js";
 script.onload=()=>createUnityInstance(canvas,config,p=>{
  document.querySelector("#bar").style.width=Math.round(p*100)+"%";document.querySelector("#percent").textContent=Math.round(p*100)+"%";
-}).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent=(language==="zh"?"载入失败：":"Loading failed: ")+err;});
+}).then(instance=>{window.unityInstance=instance;window.ganbibiReady=true;loading.style.display="none";window.GanbibiWebUpdateNotice?.start();}).catch(err=>{window.ganbibiError=String(err);const f=document.querySelector("#fail");f.style.display="block";f.textContent=(language==="zh"?"载入失败：":"Loading failed: ")+err;});
 script.onerror=()=>{window.ganbibiError="loader failed";document.querySelector("#fail").style.display="block";document.querySelector("#fail").textContent=language==="zh"?"加载器请求失败，请刷新页面。":"Could not load the game. Please reload.";};
 document.body.appendChild(script);
+</script>
+<script id="ganbibi-web-update-script">
+(function(){
+ 'use strict';
+ const current='20270102_010107_WebGL_0.6.4-test_M17PlaytestPolish.loader.js'.replace(/\.loader\.js$/,'');
+ const validBuild=x=>typeof x==='string'&&/^\d{8}_\d{6}_WebGL_[0-9A-Za-z._-]+$/.test(x);
+ const validCommit=x=>typeof x==='string'&&/^[0-9a-f]{7,40}$/i.test(x);
+ // Development Pages only. No external update requests inside GD or packaged versions.
+ const guarded=()=>new URLSearchParams(location.search).get('platform')==='gd';
+ if(!validBuild(current)||guarded()||typeof fetch!=='function'||typeof AbortController!=='function')return;
+ const card=document.getElementById('ganbibi-update-notice'),title=document.getElementById('ganbibi-update-title'),body=document.getElementById('ganbibi-update-text');
+ const refresh=document.getElementById('ganbibi-update-refresh'),later=document.getElementById('ganbibi-update-later');
+ const POLL=90000,MIN_INTERVAL=25000,INITIAL_DELAY=12000,FETCH_TIMEOUT=8000,SAVE_TIMEOUT=8000;
+ let started=false,timer=null,inFlight=false,lastCheck=-Infinity,offered=null,dismissed='',phase='idle',pending=null;
+ function render(){
+  if(!offered||offered.build===dismissed){card.hidden=true;return;}
+  const en=document.documentElement.lang==='en',saving=phase==='saving',failed=phase==='failed';
+  title.textContent=en?'New version available':'发现新版本';
+  body.textContent=saving?(en?'Saving game progress…':'正在保存游戏进度…'):failed?(en?'Save not confirmed. Wait for autosave, or refresh at your own discretion.':'尚未确认存档成功，可等待自动保存，或自行决定是否刷新。'):(en?'Refresh when convenient to play the latest version.':'方便时刷新页面，即可体验最新版本。');
+  refresh.textContent=saving?(en?'Saving…':'保存中…'):failed?(en?'Refresh anyway':'仍然刷新'):(en?'Refresh now':'立即刷新');
+  later.textContent=en?'Later':'稍后';refresh.disabled=saving;later.disabled=saving;card.hidden=false;
+ }
+ function arm(ms=POLL){if(timer!==null)clearTimeout(timer);timer=null;if(started&&!document.hidden)timer=setTimeout(check,ms);}
+ function accept(manifest){
+  const build=manifest?.build,commit=manifest?.sourceCommit;
+  if(!validBuild(build)||!validCommit(commit)||!Array.isArray(manifest.files)||!manifest.files.some(f=>f?.name===build+'.loader.js'))return;
+  // Never suggest a stale cached manifest to a page that already runs a newer timestamped build.
+  if(build===current||build.slice(0,15)<current.slice(0,15)){offered=null;phase='idle';render();return;}
+  if(build===dismissed){offered=null;phase='idle';render();return;}
+  if(offered?.build===build)return;
+  offered={build,commit:commit.toLowerCase()};phase='idle';render();
+ }
+ async function check(){
+  if(timer!==null){clearTimeout(timer);timer=null;}
+  if(!started||guarded()||document.hidden||inFlight)return;
+  if(phase==='saving'||navigator.onLine===false){arm();return;}
+  const elapsed=Date.now()-lastCheck;if(elapsed<MIN_INTERVAL){arm(MIN_INTERVAL-elapsed);return;}
+  inFlight=true;lastCheck=Date.now();let cancel=null;
+  try{
+   const url=new URL('./version.json',location.href);url.searchParams.set('_gbs_check',String(lastCheck));
+   const c=new AbortController();cancel=setTimeout(()=>c.abort(),FETCH_TIMEOUT);
+   const r=await fetch(url.href,{cache:'no-store',credentials:'same-origin',headers:{Accept:'application/json'},signal:c.signal});
+   if(!r.ok)return;const manifest=await r.json();if(started&&!document.hidden&&phase!=='saving'&&phase!=='leaving')accept(manifest);
+  }catch(_){/* Offline / missing manifest / transient deployment: keep the current game. */}
+  finally{if(cancel!==null)clearTimeout(cancel);inFlight=false;arm();}
+ }
+ function go(latest){
+  if(!latest||!validCommit(latest.commit)||phase==='leaving')return;
+  const dest=new URL(location.href),already=dest.searchParams.get('v')===latest.commit;
+  dest.searchParams.set('v',latest.commit);dest.searchParams.delete('_gbs_reload');
+  if(already)dest.searchParams.set('_gbs_reload',String(Date.now()));
+  dest.searchParams.set('lang',document.documentElement.lang==='en'?'en':'zh');
+  phase='leaving';started=false;refresh.disabled=true;later.disabled=true;clearTimeout(timer);timer=null;location.replace(dest.href);
+ }
+ function requestRefresh(){
+  if(!offered||offered.build===dismissed||phase==='saving'||phase==='leaving')return;
+  if(phase==='failed'){go(offered);return;}
+  const target=offered;phase='saving';render();let deadline=null;
+  const ready=ok=>{
+   if(pending!==ready)return;pending=null;if(deadline!==null)clearTimeout(deadline);
+   if(window.ganbibiWebUpdateSaveReady===ready)delete window.ganbibiWebUpdateSaveReady;
+   if(ok===true){phase='idle';go(target);}else{try{window.unityInstance?.SendMessage('GanbibiShop V1 M1 Carry','CancelWebUpdate');}catch(_){}phase='failed';render();}
+  };
+  pending=ready;window.ganbibiWebUpdateSaveReady=ready;deadline=setTimeout(()=>ready(false),SAVE_TIMEOUT);
+  try{const instance=window.unityInstance;if(!instance||typeof instance.SendMessage!=='function'){ready(false);return;}
+   instance.SendMessage('GanbibiShop V1 M1 Carry','SaveForWebUpdate');
+  }catch(_){ready(false);}
+ }
+ refresh.addEventListener('click',requestRefresh);
+ later.addEventListener('click',()=>{if(phase==='saving'||phase==='leaving')return;dismissed=offered?.build||'';offered=null;phase='idle';render();});
+ function wake(){if(!started)return;if(document.hidden){clearTimeout(timer);timer=null;}else check();}
+ document.addEventListener('visibilitychange',wake);window.addEventListener('focus',wake);window.addEventListener('online',wake);
+ window.GanbibiWebUpdateNotice={start(){if(started||guarded())return;started=true;arm(INITIAL_DELAY);},languageChanged:render};
+ if(window.ganbibiReady)window.GanbibiWebUpdateNotice.start();
+})();
 </script>
 </body></html>
